@@ -619,22 +619,22 @@ export default function App() {
           </p>
 
           <div className="no-scrollbar -mx-6 mt-11 flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain px-6 pb-3 sm:-mx-8 sm:px-8 md:mx-0 md:mt-12 md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-3">
-            <figure className="w-[min(76vw,52svh)] max-w-[320px] shrink-0 snap-center overflow-hidden rounded-[1.8rem] bg-black text-white shadow-[0_24px_60px_rgba(6,9,15,.18)] md:mx-auto md:w-full md:max-w-[380px]">
-              <div className="block w-full aspect-[9/16]" data-clippy-inline-media-slot="media-1" aria-label="Managed media">Loading media</div>
+            <figure className="w-[min(88vw,340px)] shrink-0 snap-center overflow-hidden rounded-[1.8rem] bg-black text-white shadow-[0_24px_60px_rgba(6,9,15,.18)] md:mx-auto md:w-full md:max-w-[380px]">
+              <iframe src="https://www.instagram.com/reel/DdWt-tpOlAY/embed/" title="Lexus RX350 handover reel from Jeff Worldwide on Instagram" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" className="block aspect-[9/17] w-full border-0 bg-black" />
               <figcaption className="px-5 py-4 sm:px-6 sm:py-5">
                 <span className="font-display block text-lg uppercase">Lexus RX350 handover, Lekki</span>
                 <span className="mt-1 block text-xs font-semibold text-white/55">@jeffworldwide_ · Instagram</span>
               </figcaption>
             </figure>
-            <figure className="w-[min(76vw,52svh)] max-w-[320px] shrink-0 snap-center overflow-hidden rounded-[1.8rem] bg-black text-white shadow-[0_24px_60px_rgba(6,9,15,.18)] md:mx-auto md:w-full md:max-w-[380px]">
-              <div className="block w-full aspect-[9/16]" data-clippy-inline-media-slot="media-2" aria-label="Managed media">Loading media</div>
+            <figure className="w-[min(88vw,340px)] shrink-0 snap-center overflow-hidden rounded-[1.8rem] bg-black text-white shadow-[0_24px_60px_rgba(6,9,15,.18)] md:mx-auto md:w-full md:max-w-[380px]">
+              <iframe src="https://www.instagram.com/reel/Dee7cS1O4aD/embed/" title="Mercedes GLE43 AMG Coupe handover reel from Jeff Worldwide on Instagram" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" className="block aspect-[9/17] w-full border-0 bg-black" />
               <figcaption className="px-5 py-4 sm:px-6 sm:py-5">
                 <span className="font-display block text-lg uppercase">Mercedes GLE43 AMG Coupe</span>
                 <span className="mt-1 block text-xs font-semibold text-white/55">@jeffworldwide_ · Instagram</span>
               </figcaption>
             </figure>
-            <figure className="w-[min(76vw,52svh)] max-w-[320px] shrink-0 snap-center overflow-hidden rounded-[1.8rem] bg-black text-white shadow-[0_24px_60px_rgba(6,9,15,.18)] md:col-span-2 md:mx-auto md:w-full md:max-w-[380px] lg:col-span-1">
-              <div className="block w-full aspect-[9/16]" data-clippy-inline-media-slot="media-3" aria-label="Managed media">Loading media</div>
+            <figure className="w-[min(88vw,340px)] shrink-0 snap-center overflow-hidden rounded-[1.8rem] bg-black text-white shadow-[0_24px_60px_rgba(6,9,15,.18)] md:col-span-2 md:mx-auto md:w-full md:max-w-[380px] lg:col-span-1">
+              <iframe src="https://www.instagram.com/reel/DIg4BDOs9S6/embed/" title="Mercedes GLA handover reel from Jeff Worldwide on Instagram" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" className="block aspect-[9/17] w-full border-0 bg-black" />
               <figcaption className="px-5 py-4 sm:px-6 sm:py-5">
                 <span className="font-display block text-lg uppercase">Mercedes GLA handover</span>
                 <span className="mt-1 block text-xs font-semibold text-white/55">@jeffworldwide_ · Instagram</span>
